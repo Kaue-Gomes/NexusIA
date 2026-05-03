@@ -1,169 +1,123 @@
-# 🚀 Landing Page - Projeto Demonstrativo
+Landing Page - Projeto Demonstrativo
+Sobre o Projeto
 
-## 📋 Sobre o Projeto
+Esta landing page foi desenvolvida com o objetivo de demonstrar competências técnicas em desenvolvimento web front-end. O projeto simula uma empresa fictícia do setor de tecnologia chamada Nexus, servindo como vitrine prática de conhecimentos em estruturação de interfaces, estilização moderna e interatividade.
 
-Esta é uma **landing page fictícia** desenvolvida exclusivamente para **demonstrar habilidades técnicas** em desenvolvimento web. O projeto simula uma empresa de tecnologia chamada "Nexus" e foi criado como um portfólio de competências em HTML, CSS e JavaScript.
+Este material possui caráter exclusivamente demonstrativo e foi criado para fins de portfólio profissional.
 
-> ⚠️ **Importante**: Este é um projeto **fictício** e **demonstrativo**. Todas as informações, empresas e produtos mencionados são apenas para fins de demonstração de habilidades técnicas.
+Aviso: Todas as informações, marcas, serviços e conteúdos apresentados neste projeto são fictícios e utilizados apenas para demonstração técnica.
 
-## 🛠️ Tecnologias Utilizadas
+Tecnologias Utilizadas
+HTML5 — Estrutura semântica e organização do conteúdo
+CSS3 — Estilização avançada, responsividade e animações visuais
+JavaScript — Recursos interativos e comportamentos dinâmicos da interface
+Principais Recursos
+Interface moderna, limpa e visualmente atrativa
+Layout totalmente responsivo para desktop, tablet e mobile
+Animações suaves para melhor experiência do usuário
+Código organizado e de fácil manutenção
+Estrutura otimizada para carregamento rápido
+Como Executar o Projeto
+Acesso Online
 
-- **HTML5** - Estruturação semântica do conteúdo
-- **CSS3** - Estilização avançada, animações e responsividade
-- **JavaScript** - Interatividade e animações dinâmicas
+A aplicação pode ser acessada diretamente pelo navegador:
 
-## ✨ Recursos e Destaques
+https://ex.codesky.com.br
 
-- 🎨 **Design moderno e sofisticado** com interface limpa
-- 🎬 **Animações fluidas** para uma experiência envolvente
-- 📱 **Layout totalmente responsivo** para todos os dispositivos
-- 🔧 **Código limpo e organizado** para fácil manutenção
-- ⚡ **Performance otimizada** com carregamento rápido
-
-## 🚀 Como Executar a Aplicação
-
-### Opção 1: Acesso Online (Recomendado)
-🌐 **Acesse diretamente**: [ex.codesky.com.br](https://ex.codesky.com.br)
-
-### Opção 2: Executar Localmente
-1. **Abra** o arquivo `index.html` no seu editor de código (VS Code, etc.)
-2. **Pressione F5** ou use o atalho de execução selecionado
-3. **Ou clique** no botão "Run" da aplicação
-4. A página será aberta automaticamente no seu navegador
-
-### Opção 3: Abertura Direta
-1. **Navegue** até a pasta do projeto
-2. **Clique duas vezes** no arquivo `index.html`
-3. A página será aberta no seu navegador padrão
-
-## 📁 Estrutura do Projeto
-
-```
+Execução Local
+Baixe ou clone os arquivos do projeto
+Abra a pasta no editor de código de sua preferência
+Execute o arquivo index.html utilizando extensão Live Server ou recurso similar
+Ou abra diretamente o arquivo no navegador
+Estrutura do Projeto
 landingpagecompartilhada/
-├── index.html          # Página principal
-├── style.css           # Estilos e animações
-├── script.js           # Funcionalidades JavaScript
-├── assets/             # Imagens e recursos
-│   ├── nexus.png       # Logo da empresa fictícia
-│   ├── nexus.avif      # Logo otimizado
-│   ├── mocupphone.png  # Mockup de dispositivo
-│   └── person*.jpg     # Imagens de pessoas
-└── README.md           # Este arquivo
-```
+├── index.html
+├── style.css
+├── script.js
+├── assets/
+│   ├── nexus.png
+│   ├── nexus.avif
+│   ├── mocupphone.png
+│   └── person*.jpg
+└── README.md
+Objetivos do Projeto
 
-## 🎯 Objetivo do Projeto
+Este projeto foi desenvolvido para evidenciar habilidades como:
 
-Este projeto foi desenvolvido para:
+Construção de interfaces modernas e responsivas
+Aplicação de boas práticas com HTML semântico
+Domínio de estilização avançada com CSS
+Implementação de interações com JavaScript
+Organização de código voltada à escalabilidade e manutenção
+Observações Importantes
+A empresa Nexus é fictícia
+As imagens utilizadas possuem finalidade ilustrativa
+O projeto não representa um produto comercial real
+Todo o conteúdo foi produzido com foco educacional e profissional
+Sugestões e Melhorias
 
-- **Demonstrar** competências em desenvolvimento front-end
-- **Mostrar** conhecimento em HTML semântico
-- **Exibir** habilidades em CSS moderno e responsivo
-- **Apresentar** domínio de JavaScript para interatividade
-- **Ilustrar** capacidade de criar interfaces modernas e atrativas
+Feedbacks são sempre bem-vindos. Sugestões relacionadas a design, performance, acessibilidade, experiência do usuário ou estrutura do código podem contribuir para futuras evoluções do projeto.
 
-## 📝 Notas Importantes
+Projeto desenvolvido para apresentação de habilidades em desenvolvimento web.
 
-- 🔸 Todas as informações da empresa "Nexus" são **fictícias**
-- 🔸 As imagens de pessoas são **ilustrativas** e não representam pessoas reais
-- 🔸 Este projeto é **puramente demonstrativo** e não possui funcionalidades reais
-- 🔸 O código está **otimizado** para fins educacionais e de portfólio
+Landing Page - Demo Project
+About the Project
 
-## 🤝 Contribuições
+This landing page was created to demonstrate technical front-end web development skills. The project simulates a fictional technology company called Nexus, serving as a practical showcase of interface design, modern styling, and interactive features.
 
-Este é um projeto demonstrativo, mas sugestões e melhorias são sempre bem-vindas! Sinta-se à vontade para:
+This project was developed exclusively for portfolio purposes.
 
-- 🐛 Reportar bugs ou problemas
-- 💡 Sugerir melhorias no design ou funcionalidades
-- 🔧 Propor otimizações de código
-- 📚 Compartilhar feedback sobre a experiência do usuário
+Notice: All information, brands, services, and content displayed in this project are fictional and used only for technical demonstration purposes.
 
----
+Technologies Used
+HTML5 — Semantic structure and content organization
+CSS3 — Advanced styling, responsiveness, and animations
+JavaScript — Interactive features and dynamic behaviors
+Main Features
+Modern, clean, and professional interface
+Fully responsive layout for desktop, tablet, and mobile
+Smooth animations for enhanced user experience
+Organized and maintainable code structure
+Optimized loading performance
+How to Run the Project
+Online Access
 
-**Desenvolvido com ❤️ para demonstrar habilidades em desenvolvimento web**
+The application can be accessed directly through the browser:
 
----
+https://ex.codesky.com.br
 
-## 🌍 English Version
-
-# 🚀 Landing Page - Demo Project
-
-## 📋 About the Project
-
-This is a **fictional landing page** developed exclusively to **demonstrate technical skills** in web development. The project simulates a technology company called "Nexus" and was created as a portfolio of HTML, CSS, and JavaScript competencies.
-
-> ⚠️ **Important**: This is a **fictional** and **demonstrative** project. All information, companies, and products mentioned are for technical skills demonstration purposes only.
-
-## 🛠️ Technologies Used
-
-- **HTML5** - Semantic content structuring
-- **CSS3** - Advanced styling, animations, and responsiveness
-- **JavaScript** - Interactivity and dynamic animations
-
-## ✨ Features & Highlights
-
-- 🎨 **Modern and sophisticated design** with clean interface
-- 🎬 **Smooth animations** for an engaging experience
-- 📱 **Fully responsive layout** for all devices
-- 🔧 **Clean and organized code** for easy maintenance
-- ⚡ **Optimized performance** with fast loading
-
-## 🚀 How to Run the Application
-
-### Option 1: Online Access (Recommended)
-🌐 **Access directly**: [ex.codesky.com.br](https://ex.codesky.com.br)
-
-### Option 2: Run Locally
-1. **Open** the `index.html` file in your code editor (VS Code, etc.)
-2. **Press F5** or use the selected execution shortcut
-3. **Or click** the "Run" button of the application
-4. The page will open automatically in your browser
-
-### Option 3: Direct Opening
-1. **Navigate** to the project folder
-2. **Double-click** the `index.html` file
-3. The page will open in your default browser
-
-## 📁 Project Structure
-
-```
+Local Execution
+Download or clone the project files
+Open the folder in your preferred code editor
+Run the index.html file using Live Server or similar tool
+Or open the file directly in your browser
+Project Structure
 landingpagecompartilhada/
-├── index.html          # Main page
-├── style.css           # Styles and animations
-├── script.js           # JavaScript functionality
-├── assets/             # Images and resources
-│   ├── nexus.png       # Fictional company logo
-│   ├── nexus.avif      # Optimized logo
-│   ├── mocupphone.png  # Device mockup
-│   └── person*.jpg     # People images
-└── README.md           # This file
-```
+├── index.html
+├── style.css
+├── script.js
+├── assets/
+│   ├── nexus.png
+│   ├── nexus.avif
+│   ├── mocupphone.png
+│   └── person*.jpg
+└── README.md
+Project Goals
 
-## 🎯 Project Objective
+This project was developed to showcase skills such as:
 
-This project was developed to:
+Building modern and responsive interfaces
+Applying semantic HTML best practices
+Advanced CSS styling techniques
+JavaScript interactivity implementation
+Scalable and maintainable code organization
+Important Notes
+Nexus is a fictional company
+All images are illustrative only
+This is not a real commercial product
+The project was created for educational and portfolio purposes
+Suggestions and Improvements
 
-- **Demonstrate** front-end development competencies
-- **Show** knowledge in semantic HTML
-- **Display** skills in modern and responsive CSS
-- **Present** JavaScript mastery for interactivity
-- **Illustrate** ability to create modern and attractive interfaces
+Feedback is always welcome. Suggestions regarding design, performance, accessibility, user experience, or code quality are valuable for future improvements.
 
-## 📝 Important Notes
-
-- 🔸 All "Nexus" company information is **fictional**
-- 🔸 People images are **illustrative** and don't represent real people
-- 🔸 This project is **purely demonstrative** and has no real functionality
-- 🔸 The code is **optimized** for educational and portfolio purposes
-
-## 🤝 Contributions
-
-This is a demonstrative project, but suggestions and improvements are always welcome! Feel free to:
-
-- 🐛 Report bugs or issues
-- 💡 Suggest design or functionality improvements
-- 🔧 Propose code optimizations
-- 📚 Share feedback on user experience
-
----
-
-**Developed with ❤️ to demonstrate web development skills**
+Developed as a professional showcase of web development skills.
