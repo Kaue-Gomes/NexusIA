@@ -1,0 +1,384 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nexus AI — Plataforma de inteligência artificial para equipes</title>
+    <meta name="description" content="Unifique geração de conteúdo, código, imagens e automação em um ambiente seguro, com governança e escala para sua organização.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <a href="#conteudo-principal" class="skip-link">Pular para o conteúdo principal</a>
+
+    <header class="header">
+        <nav class="nav" id="navbar" aria-label="Navegação principal">
+            <div class="nav__inner container">
+                <a class="brand" href="#inicio">
+                    <span class="brand__mark" aria-hidden="true"></span>
+                    <span class="brand__text">Nexus<span class="brand__accent">AI</span></span>
+                </a>
+
+                <div class="nav__drawer" id="navMenu">
+                    <ul class="nav__links">
+                        <li><a href="#plataforma">Plataforma</a></li>
+                        <li><a href="#fluxo">Como funciona</a></li>
+                        <li><a href="#planos">Planos</a></li>
+                        <li><a href="#clientes">Clientes</a></li>
+                        <li><a href="#faq">FAQ</a></li>
+                    </ul>
+                    <div class="nav__cta">
+                        <a class="btn btn--text" href="#contato">Falar com vendas</a>
+                        <a class="btn btn--primary" href="#planos">Agendar demonstração</a>
+                    </div>
+                </div>
+
+                <div class="nav__tools">
+                    <button type="button" class="icon-btn" id="themeToggle" aria-label="Alternar tema claro ou escuro" title="Tema">
+                        <i class="fa-solid fa-moon" aria-hidden="true"></i>
+                    </button>
+                    <button type="button" class="nav__toggle" id="navToggle" aria-expanded="false" aria-controls="navMenu" aria-label="Abrir menu de navegação">
+                        <span></span><span></span><span></span>
+                    </button>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main id="conteudo-principal">
+        <section class="hero" id="inicio" aria-labelledby="hero-title">
+            <div class="hero__grid container">
+                <div class="hero__copy reveal">
+                    <div class="hero__badge">
+                        <span class="hero__badge-dot" aria-hidden="true"></span>
+                        Plataforma enterprise de IA
+                    </div>
+                    <h1 id="hero-title" class="hero__title">IA integrada ao fluxo de trabalho da sua empresa</h1>
+                    <p class="hero__lead">Modelos sob políticas claras, trilhas de auditoria e permissões por equipe. Menos ferramentas soltas — mais previsibilidade na operação.</p>
+                    <ul class="hero__checks" aria-label="Benefícios resumidos">
+                        <li><i class="fa-solid fa-check" aria-hidden="true"></i> Implantação assistida e SLA definido</li>
+                        <li><i class="fa-solid fa-check" aria-hidden="true"></i> Dados tratados conforme sua política de retenção</li>
+                        <li><i class="fa-solid fa-check" aria-hidden="true"></i> API e SSO prontos para ambientes corporativos</li>
+                    </ul>
+                    <div class="hero__actions">
+                        <a href="#planos" class="btn btn--primary btn--lg">Ver planos e preços</a>
+                        <a href="#contato" class="btn btn--secondary btn--lg">Solicitar proposta</a>
+                    </div>
+                    <p class="hero__note">Contratos mensais ou anuais. Sem taxa de setup nos planos Profissional e superiores.</p>
+                </div>
+                <figure class="hero__media reveal reveal--delay">
+                    <div class="hero__frame">
+                        <img src="assets/nexus.png" alt="Painel resumido da plataforma Nexus AI" width="640" height="480" loading="eager" decoding="async">
+                    </div>
+                    <figcaption class="hero__caption">Visão consolidada de uso, custos e políticas por área.</figcaption>
+                </figure>
+            </div>
+        </section>
+
+        <section class="strip" aria-label="Indústrias atendidas">
+            <div class="container strip__inner">
+                <p class="strip__label">Ambientes onde a Nexus costuma ser adotada primeiro</p>
+                <ul class="strip__list">
+                    <li>Marketing &amp; growth</li>
+                    <li>Engenharia de software</li>
+                    <li>Operações &amp; CX</li>
+                    <li>Produto &amp; dados</li>
+                    <li>Consultoria &amp; serviços</li>
+                </ul>
+            </div>
+        </section>
+
+        <section class="metrics section" aria-label="Indicadores">
+            <div class="container metrics__grid">
+                <div class="metric reveal">
+                    <p class="metric__value">99,9%</p>
+                    <p class="metric__label">Meta de disponibilidade em produção (SLA contratual)</p>
+                </div>
+                <div class="metric reveal">
+                    <p class="metric__value">40%</p>
+                    <p class="metric__label">Redução média reportada em retrabalho editorial em 90 dias*</p>
+                </div>
+                <div class="metric reveal">
+                    <p class="metric__value">24 h</p>
+                    <p class="metric__label">Tempo típico de resposta prioritária em incidentes (plano Empresarial)</p>
+                </div>
+            </div>
+            <p class="metrics__disclaimer container">*Cenários ilustrativos com base em feedback de clientes piloto. Resultados variam por processo e adoção.</p>
+        </section>
+
+        <section class="section" id="plataforma" aria-labelledby="plat-title">
+            <div class="container">
+                <header class="section-head reveal">
+                    <p class="section-kicker">Plataforma</p>
+                    <h2 id="plat-title" class="section-title">Um único ambiente para conteúdo, mídia, código e automação</h2>
+                    <p class="section-desc">Cada módulo respeita as mesmas políticas de acesso e o mesmo painel de governança — simplificando auditoria e onboarding de novas equipes.</p>
+                </header>
+                <div class="feature-board">
+                    <article class="feature-card reveal">
+                        <div class="feature-card__icon"><i class="fa-solid fa-file-lines" aria-hidden="true"></i></div>
+                        <h3 class="feature-card__title">Conteúdo e comunicação</h3>
+                        <p class="feature-card__text">Textos longos e curtos com voz da marca, revisão por estágios e exportação para os canais que você já usa.</p>
+                    </article>
+                    <article class="feature-card reveal">
+                        <div class="feature-card__icon"><i class="fa-solid fa-image" aria-hidden="true"></i></div>
+                        <h3 class="feature-card__title">Geração visual</h3>
+                        <p class="feature-card__text">Briefings estruturados, formatos de campanha e biblioteca de aprovação para manter consistência criativa.</p>
+                    </article>
+                    <article class="feature-card reveal">
+                        <div class="feature-card__icon"><i class="fa-solid fa-code" aria-hidden="true"></i></div>
+                        <h3 class="feature-card__title">Engenharia</h3>
+                        <p class="feature-card__text">Assistência a código alinhada aos seus repositórios e padrões internos, com trilhas de revisão humana.</p>
+                    </article>
+                    <article class="feature-card reveal">
+                        <div class="feature-card__icon"><i class="fa-solid fa-chart-column" aria-hidden="true"></i></div>
+                        <h3 class="feature-card__title">Dados e relatórios</h3>
+                        <p class="feature-card__text">Resumos executivos, detecção de anomalias descritivas e exportação para ferramentas de BI.</p>
+                    </article>
+                    <article class="feature-card reveal">
+                        <div class="feature-card__icon"><i class="fa-solid fa-diagram-project" aria-hidden="true"></i></div>
+                        <h3 class="feature-card__title">Automação</h3>
+                        <p class="feature-card__text">Orquestração de tarefas recorrentes com gatilhos, aprovações e registros para compliance.</p>
+                    </article>
+                    <article class="feature-card reveal">
+                        <div class="feature-card__icon"><i class="fa-solid fa-shield-halved" aria-hidden="true"></i></div>
+                        <h3 class="feature-card__title">Governança</h3>
+                        <p class="feature-card__text">Perfis, escopos por workspace e trilhas de uso para reduzir risco operacional sem travar o time.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="section section--alt" id="fluxo" aria-labelledby="fluxo-title">
+            <div class="container">
+                <header class="section-head section-head--center reveal">
+                    <p class="section-kicker">Como funciona</p>
+                    <h2 id="fluxo-title" class="section-title">Da contratação ao uso contínuo em três etapas</h2>
+                </header>
+                <ol class="steps">
+                    <li class="step reveal">
+                        <span class="step__num" aria-hidden="true">01</span>
+                        <h3 class="step__title">Diagnóstico e políticas</h3>
+                        <p class="step__text">Mapeamos times, dados sensíveis e requisitos legais. Configuramos políticas de retenção, SSO e escopos iniciais.</p>
+                    </li>
+                    <li class="step reveal">
+                        <span class="step__num" aria-hidden="true">02</span>
+                        <h3 class="step__title">Implantação e treinamento</h3>
+                        <p class="step__text">Workspaces piloto, playbooks por função e treinamento para administradores. Documentação versionada no seu portal.</p>
+                    </li>
+                    <li class="step reveal">
+                        <span class="step__num" aria-hidden="true">03</span>
+                        <h3 class="step__title">Escala e revisão</h3>
+                        <p class="step__text">Relatórios de adoção, ajuste de cotas e integrações adicionais. Reuniões de sucesso do cliente conforme o plano.</p>
+                    </li>
+                </ol>
+            </div>
+        </section>
+
+        <section class="section" id="planos" aria-labelledby="planos-title">
+            <div class="container">
+                <header class="section-head section-head--center reveal">
+                    <p class="section-kicker">Planos</p>
+                    <h2 id="planos-title" class="section-title">Previsibilidade de custo, sem surpresas na fatura</h2>
+                    <p class="section-desc">Valores em reais, faturamento mensal. Upgrade ou downgrade com um ciclo de aviso prévio definido em contrato.</p>
+                </header>
+                <div class="pricing">
+                    <article class="price-card reveal">
+                        <h3 class="price-card__name">Iniciante</h3>
+                        <p class="price-card__for">Indivíduos e projetos pontuais</p>
+                        <p class="price-card__amount">R$49<span class="price-card__period">/mês</span></p>
+                        <ul class="price-card__list">
+                            <li>100 créditos de uso por mês</li>
+                            <li>Geração de texto essencial</li>
+                            <li>Imagens em resolução intermediária</li>
+                            <li>Suporte por e-mail (48 h úteis)</li>
+                            <li>1 usuário</li>
+                        </ul>
+                        <a href="#" class="btn btn--secondary btn--wide">Contratar Iniciante</a>
+                    </article>
+                    <article class="price-card price-card--featured reveal">
+                        <p class="price-card__ribbon">Recomendado</p>
+                        <h3 class="price-card__name">Profissional</h3>
+                        <p class="price-card__for">Squads e pequenas empresas</p>
+                        <p class="price-card__amount">R$149<span class="price-card__period">/mês</span></p>
+                        <ul class="price-card__list">
+                            <li>500 créditos de uso por mês</li>
+                            <li>Texto avançado e modelos salvos</li>
+                            <li>Imagens em alta resolução</li>
+                            <li>Assistência a código</li>
+                            <li>Análise de dados básica</li>
+                            <li>Suporte prioritário (horário comercial)</li>
+                            <li>Até 3 usuários</li>
+                        </ul>
+                        <a href="#" class="btn btn--primary btn--wide">Contratar Profissional</a>
+                    </article>
+                    <article class="price-card reveal">
+                        <h3 class="price-card__name">Empresarial</h3>
+                        <p class="price-card__for">Multi-times e integrações corporativas</p>
+                        <p class="price-card__amount">R$399<span class="price-card__period">/mês</span></p>
+                        <ul class="price-card__list">
+                            <li>1.500 créditos de uso por mês</li>
+                            <li>Todos os módulos premium</li>
+                            <li>API completa e ambientes segregados</li>
+                            <li>Automação de fluxos aprovados</li>
+                            <li>Análise de dados avançada</li>
+                            <li>Suporte 24/7 com SLA</li>
+                            <li>Até 10 usuários incluídos</li>
+                            <li>Treinamento sob medida</li>
+                        </ul>
+                        <a href="#contato" class="btn btn--secondary btn--wide">Falar com especialista</a>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="section section--alt" id="clientes" aria-labelledby="depo-title">
+            <div class="container">
+                <header class="section-head section-head--center reveal">
+                    <p class="section-kicker">Clientes</p>
+                    <h2 id="depo-title" class="section-title">O que mudou na operação após a adoção</h2>
+                </header>
+                <div class="quotes">
+                    <figure class="quote reveal">
+                        <blockquote class="quote__text">Redesenhamos nosso fluxo editorial com a Nexus: menos revisões circulares e previsibilidade de publicação. O marketing passou a enxergar custo por peça com clareza.</blockquote>
+                        <figcaption class="quote__meta">
+                            <img class="quote__avatar" src="assets/personfemale2.jpg" alt="" width="48" height="48" decoding="async">
+                            <div>
+                                <cite class="quote__name">Ana Silva</cite>
+                                <p class="quote__role">Diretora de marketing — TechCorp</p>
+                            </div>
+                        </figcaption>
+                    </figure>
+                    <figure class="quote reveal">
+                        <blockquote class="quote__text">Integramos ao nosso Git e políticas de segurança. O ganho foi menos tempo em boilerplate e mais foco em desenho de sistema e testes críticos.</blockquote>
+                        <figcaption class="quote__meta">
+                            <img class="quote__avatar" src="assets/person1.jpg" alt="" width="48" height="48" decoding="async">
+                            <div>
+                                <cite class="quote__name">Rafael Mendes</cite>
+                                <p class="quote__role">Engenheiro de software sênior — InnovateTech</p>
+                            </div>
+                        </figcaption>
+                    </figure>
+                    <figure class="quote reveal">
+                        <blockquote class="quote__text">Com time enxuto, precisávamos de padrão sem microgerenciamento. A governança centralizada da Nexus nos deu ritmo de empresa maior sem perder o controle.</blockquote>
+                        <figcaption class="quote__meta">
+                            <img class="quote__avatar" src="assets/personfemale1.jpg" alt="" width="48" height="48" decoding="async">
+                            <div>
+                                <cite class="quote__name">Carla Oliveira</cite>
+                                <p class="quote__role">CEO — StartGrow</p>
+                            </div>
+                        </figcaption>
+                    </figure>
+                </div>
+            </div>
+        </section>
+
+        <section class="section" id="faq" aria-labelledby="faq-title">
+            <div class="container container--narrow">
+                <header class="section-head reveal">
+                    <p class="section-kicker">Perguntas frequentes</p>
+                    <h2 id="faq-title" class="section-title">Esclarecimentos antes da contratação</h2>
+                </header>
+                <div class="faq">
+                    <details class="faq-item reveal">
+                        <summary class="faq-item__q">Onde meus dados são processados e armazenados?</summary>
+                        <div class="faq-item__a">
+                            <p>Definimos região e opções de processamento no contrato. Dados podem permanecer em instâncias dedicadas conforme o plano Empresarial e seus aditivos de localidade.</p>
+                        </div>
+                    </details>
+                    <details class="faq-item reveal">
+                        <summary class="faq-item__q">Posso integrar com SSO e diretório corporativo?</summary>
+                        <div class="faq-item__a">
+                            <p>Sim. Os planos Profissional e Empresarial suportam provedores SAML/OIDC comuns. O mapeamento de grupos para workspaces é configurado na implantação.</p>
+                        </div>
+                    </details>
+                    <details class="faq-item reveal">
+                        <summary class="faq-item__q">Como funciona o modelo de créditos?</summary>
+                        <div class="faq-item__a">
+                            <p>Cada operação consome créditos conforme tabela publicada no painel. Créditos não utilizados no mês podem ser acumulados até o limite do seu plano, salvo cláusula contratual diferente.</p>
+                        </div>
+                    </details>
+                    <details class="faq-item reveal">
+                        <summary class="faq-item__q">Há período de teste ou piloto?</summary>
+                        <div class="faq-item__a">
+                            <p>Oferecemos piloto técnico assistido para Empresarial. Para demais planos, recomendamos o tier Iniciante para validação interna antes de expandir licenças.</p>
+                        </div>
+                    </details>
+                </div>
+            </div>
+        </section>
+
+        <section class="cta-band" id="contato" aria-labelledby="cta-title">
+            <div class="container cta-band__inner">
+                <div class="cta-band__copy reveal">
+                    <h2 id="cta-title" class="cta-band__title">Próximo passo: alinhar escopo e cronograma</h2>
+                    <p class="cta-band__text">Envie sua necessidade ou agende uma apresentação com documentação e referências sob NDA. Resposta em até dois dias úteis.</p>
+                </div>
+                <div class="cta-band__actions reveal">
+                    <a href="#planos" class="btn btn--inverse btn--lg">Comparar planos</a>
+                    <a href="#" class="btn btn--ghost-light btn--lg">Baixar visão do produto (PDF)</a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container footer__grid">
+            <div class="footer__brand">
+                <a class="brand brand--footer" href="#inicio">
+                    <span class="brand__mark" aria-hidden="true"></span>
+                    <span class="brand__text">Nexus<span class="brand__accent">AI</span></span>
+                </a>
+                <p class="footer__tagline">Software de produtividade com IA para organizações que precisam de previsibilidade, não apenas experimentos.</p>
+                <div class="footer__social">
+                    <a href="#" class="footer__social-link" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in" aria-hidden="true"></i></a>
+                    <a href="#" class="footer__social-link" aria-label="Instagram"><i class="fa-brands fa-instagram" aria-hidden="true"></i></a>
+                </div>
+            </div>
+            <div class="footer__col">
+                <h3 class="footer__heading">Produto</h3>
+                <ul class="footer__list">
+                    <li><a href="#plataforma">Capacidades</a></li>
+                    <li><a href="#planos">Preços</a></li>
+                    <li><a href="#">Status e incidentes</a></li>
+                    <li><a href="#">Notas de versão</a></li>
+                </ul>
+            </div>
+            <div class="footer__col">
+                <h3 class="footer__heading">Empresa</h3>
+                <ul class="footer__list">
+                    <li><a href="#">Sobre</a></li>
+                    <li><a href="#">Carreiras</a></li>
+                    <li><a href="#contato">Contato comercial</a></li>
+                    <li><a href="#">Imprensa</a></li>
+                </ul>
+            </div>
+            <div class="footer__col">
+                <h3 class="footer__heading">Legal</h3>
+                <ul class="footer__list">
+                    <li><a href="#">Termos de uso</a></li>
+                    <li><a href="#">Privacidade e DPA</a></li>
+                    <li><a href="#">Segurança</a></li>
+                </ul>
+            </div>
+            <div class="footer__newsletter">
+                <h3 class="footer__heading">Newsletter executiva</h3>
+                <p class="footer__newsletter-desc">Boletim mensal: governança de IA e mudanças regulatórias resumidas.</p>
+                <form class="footer__form" id="newsletter-form" novalidate>
+                    <label class="visually-hidden" for="newsletter-email">Endereço de e-mail</label>
+                    <input id="newsletter-email" class="footer__input" name="email" type="email" autocomplete="email" placeholder="nome@empresa.com" required>
+                    <button type="submit" class="btn btn--primary btn--compact">Inscrever</button>
+                </form>
+            </div>
+        </div>
+        <div class="footer__bottom container">
+            <p class="footer__copy">&copy; 2026 Kauê Gomes. Todos os direitos reservados.</p>
+            <p class="footer__locale">São Paulo, Brasil</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
